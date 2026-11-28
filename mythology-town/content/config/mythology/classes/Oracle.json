@@ -6,9 +6,15 @@
 				"female" : "mythology/battleHeroOracle",
 				"male" : "mythology/battleHeroOracle"
 			}
-		},		
-		"mapObject" : { "templates" : { "default" : { "animation" : "mythology/mapHeroOracle" }}},
-		"commander" : "myMedusa",		
+		},
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "mythology/mapHeroOracle"
+				}
+			}
+		},
+		"commander" : "myMedusa",
 		"faction" : "mythology",
 		"affinity" : "magic",
 		"primarySkills" : {

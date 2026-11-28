@@ -2,7 +2,7 @@
 	"cerce" : {
 		"class" : "myOracle",
 		"female" : false,
-         "texts" : {
+		"texts" : {
 			"name" : "Cerce",
 			"biography" : "undetermined.",
 			"specialty" : {
@@ -12,13 +12,14 @@
 			}
 		},
 		"images" : {
-			
 			"specialtySmall" : "mythology/heroes/cerce/spec-small.png",
 			"specialtyLarge" : "mythology/heroes/cerce/spec-large.png",
 			"large" : "mythology/heroes/cerce/portrait-large.png",
 			"small" : "mythology/heroes/cerce/portrait-small.png"
 		},
-        "spellbook" : [ "magicArrow" ],
+		"spellbook" : [
+			"magicArrow"
+		],
 		"army" : [
 			{
 				"creature" : "mylv1",
@@ -36,9 +37,15 @@
 				"min" : 3
 			}
 		],
-        "skills" : [
-			{ "skill" : "wisdom", "level" : "basic" },
-			{ "skill" : "fireMagic", "level" : "expert" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "fireMagic",
+				"level" : "expert"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {

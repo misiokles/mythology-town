@@ -34,10 +34,18 @@
 				"min" : 3
 			}
 		],
-		"spellbook" : [ "magicArrow" ],
+		"spellbook" : [
+			"magicArrow"
+		],
 		"skills" : [
-			{ "skill" : "wisdom", "level" : "basic" },
-			{ "skill" : "sorcery", "level" : "basic" }
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "sorcery",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"secondary" : "sorcery"

@@ -12,23 +12,27 @@
 		"aiValue" : 297,
 		"attack" : 6,
 		"doubleWide" : true,
-                "cost" : {
+		"cost" : {
 			"gold" : 170
 		},
 		"damage" : {
-			 "max" : 4,
-			 "min" : 2
+			"max" : 4,
+			"min" : 2
 		},
 		"defense" : 6,
 		"fightValue" : 289,
 		"graphics" : {
 			"animation" : "mythology/battle/lv2up.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "mythology/map/lv2up.def",
 			"iconSmall" : "mythology/iconsSmall/lv2up.bmp",
 			"iconLarge" : "mythology/iconsBig/lv2up.bmp",
 			"timeBetweenFidgets" : 1
-        },
+		},
 
 		"growth" : 15,
 		"hitPoints" : 15,
@@ -43,9 +47,8 @@
 		"speed" : 7,
 		"abilities" : {
 			"JOUSTING" : {
-				"type" : "JOUSTING",
+				"type" : "JOUSTING"
 			}
 		}
 	}
 }
-

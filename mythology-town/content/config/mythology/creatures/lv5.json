@@ -12,7 +12,7 @@
 		"aiValue" : 802,
 		"attack" : 14,
 		"hasDoubleWeek" : true,
-        "cost" : {
+		"cost" : {
 			"gold" : 500
 		},
 		"damage" : {
@@ -23,12 +23,15 @@
 		"fightValue" : 880,
 		"graphics" : {
 			"animation" : "mythology/battle/lv5.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "mythology/map/lv5.def",
 			"iconSmall" : "mythology/iconsSmall/lv5.bmp",
 			"iconLarge" : "mythology/iconsBig/lv5.bmp",
-			"timeBetweenFidgets" : 1,
-			
+			"timeBetweenFidgets" : 1
 		},
 		"growth" : 3,
 		"hitPoints" : 50,
@@ -37,11 +40,11 @@
 			"mylv5up"
 		],
 		"sound" : {
-             "attack" : "MINOATTK.wav",
+			"attack" : "MINOATTK.wav",
 			"defend" : "MINODFND.wav",
 			"killed" : "MINOKILL.wav",
 			"move" : "MINOMOVE.wav",
-			"wince" : "MINOWNCE.wav"                    
+			"wince" : "MINOWNCE.wav"
 		},
 		"speed" : 6,
 		"abilities" : {
@@ -50,6 +53,6 @@
 				"val" : 1,
 				"valueType" : "AT_LEAST"
 			}
-		}	
+		}
 	}
 }

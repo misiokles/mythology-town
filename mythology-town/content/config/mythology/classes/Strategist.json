@@ -6,8 +6,14 @@
 				"female" : "mythology/battleHeroStrategist",
 				"male" : "mythology/battleHeroStrategist"
 			}
-		},	
-		"mapObject" : { "templates" : { "default" : { "animation" : "mythology/mapHeroStrategist" }}},
+		},
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "mythology/mapHeroStrategist"
+				}
+			}
+		},
 		"commander" : "myMedusa",
 		"faction" : "mythology",
 		"affinity" : "might",
@@ -70,7 +76,7 @@
 			"stronghold" : 4,
 			"fortress" : 4,
 			"conflux" : 4,
-			"mythology" : 4                  
+			"mythology" : 4
 		}
 	}
 }

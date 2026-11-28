@@ -17,22 +17,22 @@
 		"attack" : 18,
 		"defense" : 19,
 		"damage" : {
-			 "min" : 35,
-			 "max" : 45
+			"min" : 35,
+			"max" : 45
 		},
 		"fightValue" : 10000,
 		"aiValue" : 20000,
 		"advMapAmount" : {
-			 "min" : 2,
-			 "max" : 5
+			"min" : 2,
+			"max" : 5
 		},
 		"growth" : 1,
 		"hasDoubleWeek" : false,
-		 "upgrades" : [
+		"upgrades" : [
 			"mylv7up"
 		],
-		"abilities" : //no melee penalty?
-		{
+		//no melee penalty?
+		"abilities" : {
 			"king3" : {
 				"type" : "KING",
 				"val" : 3,
@@ -41,7 +41,7 @@
 			"shooter" : {
 				"type" : "SHOOTER"
 			},
-		    "immuneToMind" : {
+			"immuneToMind" : {
 				"type" : "MIND_IMMUNITY"
 			},
 			"hateRedDragons" : {
@@ -54,7 +54,7 @@
 				"subtype" : "creature.blackDragon",
 				"val" : 50
 			}
-		},		
+		},
 		"graphics" : {
 			"animation" : "mythology/battle/lv7.DEF",
 			"map" : "mythology/map/lv7.def",
@@ -77,7 +77,20 @@
 					"lowerX" : 19,
 					"lowerY" : -1
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
 		},
 		"sound" : {

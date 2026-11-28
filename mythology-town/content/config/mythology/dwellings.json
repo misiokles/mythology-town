@@ -3,77 +3,133 @@
 		"types" : {
 			"myHarpyLoft" : {
 				"name" : "Harpy Loft",
-				"creatures" : [[ "mylv1" ]],
+				"creatures" : [
+					[
+						"mylv1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "mythology/adventure-map/dwelling-1.def",
-						"mask" : [ "VVV", "VBB", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
 					}
 				}
 			},
 			"myCentaurusStables" : {
 				"name" : "Centaurus Stables",
-				"creatures" : [[ "mylv2" ]],
+				"creatures" : [
+					[
+						"mylv2"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "mythology/adventure-map/dwelling-2.def",
-						"mask" : [ "VVV", "VVB", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVB",
+							"VAB"
+						]
 					}
 				}
 			},
 			"myPegasusWaterfall" : {
 				"name" : "Pegasus Waterfall",
-				"creatures" : [[ "mylv3" ]],
+				"creatures" : [
+					[
+						"mylv3"
+					]
+				],
 				"templates" : {
-					"default" : {	
+					"default" : {
 						"animation" : "mythology/adventure-map/dwelling-3.def",
-						"mask" : [ "VVV", "VVV", "VVB", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVB",
+							"VBA"
+						]
 					}
 				}
 			},
 			"myCaveOfTheCyclops" : {
 				"name" : "Cave of the Cyclops",
-				"creatures" : [[ "mylv4" ]],
+				"creatures" : [
+					[
+						"mylv4"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "mythology/adventure-map/dwelling-4.def",
-						"mask" : [ "VVV", "VBB", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
 					}
 				}
 			},
 			"myLabyrinth" : {
 				"name" : "Labyrinth",
-				"creatures" : [[ "mylv5" ]],
+				"creatures" : [
+					[
+						"mylv5"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "mythology/adventure-map/dwelling-5.def",
-						"mask" : [ "VBB", "VAB" ]
+						"mask" : [
+							"VBB",
+							"VAB"
+						]
 					}
 				}
 			},
 			"myLair" : {
 				"name" : "Lair of the Manticores",
-				"creatures" : [[ "mylv6" ]],
+				"creatures" : [
+					[
+						"mylv6"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "mythology/adventure-map/dwelling-6.def",
-						"mask" : [ "VVV", "VBB", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
 					}
 				}
 			},
 			"myTemple" : {
 				"name" : "Temple of Thunder",
-				"creatures" : [[ "mylv7" ]],
+				"creatures" : [
+					[
+						"mylv7"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "mythology/adventure-map/dwelling-7.def",
-						"mask" : [ "VVV", "VBB", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
 					}
 				}
 			}
-		}		
+		}
 	}
 }

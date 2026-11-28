@@ -1,6 +1,6 @@
 {
 	"mylv3up" : {
-				"name" : {
+		"name" : {
 			"plural" : "Silver Pegasi",
 			"singular" : "Silver Pegasus"
 		},
@@ -31,9 +31,9 @@
 			"iconLarge" : "mythology/iconsBig/lv3up",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
-				"walk" : 1.00,
-				"idle" : 10.00,
-				"attack" : 1.00
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
 			}
 		},
 		"doubleWide" : true,

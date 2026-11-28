@@ -10,7 +10,7 @@
 				"tooltip" : "Creature Bonus: Ballista",
 				"name" : "Ballista"
 			}
-		}, 
+		},
 		"images" : {
 			"specialtySmall" : "mythology/heroes/arges/spec-small.png",
 			"specialtyLarge" : "mythology/heroes/arges/spec-large.png",
@@ -34,12 +34,18 @@
 				"min" : 3
 			}
 		],
-        "skills" : [
-			{ "skill" : "offence", "level" : "basic" },
-			{ "skill" : "artillery", "level" : "basic" }
+		"skills" : [
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			},
+			{
+				"skill" : "artillery",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"creature" : "ballista"
-		}		
+		}
 	}
 }

@@ -21,7 +21,7 @@
 		"growth" : 4,
 		"hitPoints" : 30,
 		"shots" : 14,
-        "upgrades" : [
+		"upgrades" : [
 			"mylv4up"
 		],
 		"speed" : 5,
@@ -35,9 +35,9 @@
 			"iconLarge" : "mythology/iconsBig/lv4.bmp",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
-				"walk" : 1.00,
-				"idle" : 10.00,
-				"attack" : 1.00
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
 			},
 			"missile" : {
 				"projectile" : "PORCHX.DEF",
@@ -50,7 +50,20 @@
 					"lowerX" : 29,
 					"lowerY" : -14
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
 		},
 		"sound" : {
@@ -71,15 +84,36 @@
 				"bonus" : {
 					"type" : "SHOTS"
 				},
-				"values" : [0, 0, 1, 2, 3, 4, 5, 6, 7, 8]
+				"values" : [
+					0,
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
 				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			}
 		]
 	}
-	
 }

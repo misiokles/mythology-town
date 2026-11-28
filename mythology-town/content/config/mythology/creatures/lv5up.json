@@ -12,7 +12,7 @@
 		"aiValue" : 728,
 		"attack" : 15,
 		"hasDoubleWeek" : true,
-        "cost" : {
+		"cost" : {
 			"gold" : 575
 		},
 		"damage" : {
@@ -23,12 +23,15 @@
 		"fightValue" : 1091,
 		"graphics" : {
 			"animation" : "mythology/battle/lv5up.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "mythology/map/lv5up.def",
 			"iconSmall" : "mythology/iconsSmall/lv5up.bmp",
 			"iconLarge" : "mythology/iconsBig/lv5up.bmp",
-			"timeBetweenFidgets" : 1,
-			
+			"timeBetweenFidgets" : 1
 		},
 		"growth" : 3,
 		"hitPoints" : 50,
@@ -48,6 +51,6 @@
 				"val" : 1,
 				"valueType" : "AT_LEAST"
 			}
-		}	
+		}
 	}
 }

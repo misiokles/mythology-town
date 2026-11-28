@@ -13,8 +13,8 @@
 		"attack" : 8,
 		"defense" : 8,
 		"damage" : {
-			 "min" : 4,
-			 "max" : 6
+			"min" : 4,
+			"max" : 6
 		},
 		"growth" : 8,
 		"hitPoints" : 60,
@@ -49,20 +49,32 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
+		},
 		"sound" : {
-                       "attack" : "MEDUATTK.wav",
+			"attack" : "MEDUATTK.wav",
 			"defend" : "MEDUDFND.wav",
 			"killed" : "MEDUKILL.wav",
 			"move" : "LCRSMOVE.wav",
 			"shoot" : "ZELTSHOT.wav",
 			"wince" : "MEDUWNCE.wav"
-
-         },
+		},
 		"abilities" : {
-        		"shooter" : {
+			"shooter" : {
 				"type" : "SHOOTER"
 			},
 
@@ -86,9 +98,9 @@
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.bloodlust",
 				"val" : 3
-                  },
-                  "noMind" : {
-                   "type" : "MIND_IMMUNITY"
+			},
+			"noMind" : {
+				"type" : "MIND_IMMUNITY"
 			}
 		}
 	}

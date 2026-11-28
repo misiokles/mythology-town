@@ -3,7 +3,6 @@
 		"class" : "myStrategist",
 		"female" : true,
 
-		
 		"texts" : {
 			"name" : "Menelaos",
 			"biography" : "wip",
@@ -19,7 +18,6 @@
 			"large" : "mythology/heroes/menelaos/portrait-large.png",
 			"small" : "mythology/heroes/menelaos/portrait-small.png"
 		},
-
 
 		"army" : [
 			{
@@ -39,11 +37,17 @@
 			}
 		],
 		"skills" : [
-			{ "skill" : "leadership", "level" : "basic" },
-			{ "skill" : "learning", "level" : "basic" }
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "learning",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"creature" : "mylv6"
-		}		
+		}
 	}
 }

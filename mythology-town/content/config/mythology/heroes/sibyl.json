@@ -34,10 +34,18 @@
 				"min" : 3
 			}
 		],
-		"spellbook" : [ "dispel" ],
+		"spellbook" : [
+			"dispel"
+		],
 		"skills" : [
-			{ "skill" : "wisdom", "level" : "basic" },
-			{ "skill" : "eagleEye", "level" : "basic" }
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "eagleEye",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"secondary" : "eagleEye"

@@ -12,7 +12,7 @@
 		"aiValue" : 118,
 		"attack" : 4,
 		"hasDoubleWeek" : true,
-                "cost" : {
+		"cost" : {
 			"gold" : 60
 		},
 		"damage" : {
@@ -24,17 +24,20 @@
 		"horde" : 7,
 		"graphics" : {
 			"animation" : "mythology/battle/lv1up.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "mythology/map/lv1up.def",
 			"iconSmall" : "mythology/iconsSmall/lv1up.bmp",
 			"iconLarge" : "mythology/iconsBig/lv1up.bmp",
-			"timeBetweenFidgets" : 10,
-			
+			"timeBetweenFidgets" : 10
 		},
 
 		"growth" : 14,
 		"hitPoints" : 5,
-        "level" : 1,
+		"level" : 1,
 		"sound" : {
 			"attack" : "HARPATTK.wav",
 			"defend" : "HARPDFND.wav",

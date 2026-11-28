@@ -3,7 +3,6 @@
 		"class" : "myOracle",
 		"female" : true,
 
-		
 		"texts" : {
 			"name" : "Celaeno",
 			"biography" : "wip.",
@@ -19,7 +18,7 @@
 			"large" : "mythology/heroes/celaeno/portrait-large.png",
 			"small" : "mythology/heroes/celaeno/portrait-small.png"
 		},
-        "army" : [
+		"army" : [
 			{
 				"creature" : "mylv1",
 				"max" : 14,
@@ -36,13 +35,21 @@
 				"min" : 10
 			}
 		],
-		"spellbook" : [ "curse" ],
+		"spellbook" : [
+			"curse"
+		],
 		"skills" : [
-			{ "skill" : "wisdom", "level" : "basic" },
-			{ "skill" : "scholar", "level" : "basic" }
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "scholar",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"creature" : "mylv1"
-		}		
+		}
 	}
 }

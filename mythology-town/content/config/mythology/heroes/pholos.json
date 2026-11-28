@@ -2,7 +2,7 @@
 	"pholos" : {
 		"class" : "myOracle",
 		"female" : false,
-         "texts" : {
+		"texts" : {
 			"name" : "Pholos",
 			"biography" : "undetermined.",
 			"specialty" : {
@@ -12,13 +12,14 @@
 			}
 		},
 		"images" : {
-			
 			"specialtySmall" : "mythology/heroes/pholos/spec-small.png",
 			"specialtyLarge" : "mythology/heroes/pholos/spec-large.png",
 			"large" : "mythology/heroes/pholos/portrait-large.png",
 			"small" : "mythology/heroes/pholos/portrait-small.png"
 		},
-        "spellbook" : [ "disruptingRay" ],
+		"spellbook" : [
+			"disruptingRay"
+		],
 		"army" : [
 			{
 				"creature" : "mylv1",
@@ -36,9 +37,15 @@
 				"min" : 3
 			}
 		],
-        "skills" : [
-			{ "skill" : "wisdom", "level" : "basic" },
-			{ "skill" : "fireMagic", "level" : "expert" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "fireMagic",
+				"level" : "expert"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {

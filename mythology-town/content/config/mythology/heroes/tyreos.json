@@ -3,7 +3,6 @@
 		"class" : "myStrategist",
 		"female" : true,
 
-		
 		"texts" : {
 			"name" : "Tyreos",
 			"biography" : "wip.",
@@ -19,7 +18,6 @@
 			"large" : "mythology/heroes/tyreos/portrait-large.png",
 			"small" : "mythology/heroes/tyreos/portrait-small.png"
 		},
-
 
 		"army" : [
 			{
@@ -39,11 +37,17 @@
 			}
 		],
 		"skills" : [
-			{ "skill" : "tactics", "level" : "basic" },
-			{ "skill" : "offence", "level" : "basic" }
+			{
+				"skill" : "tactics",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"creature" : "mylv6"
-		}		
+		}
 	}
 }

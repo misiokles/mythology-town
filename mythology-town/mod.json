@@ -7,7 +7,7 @@
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.7.0"
-	},	
+	},
 	"depends" : [
 		"newtown-terrains.meadlandterrain"
 	],
@@ -15,15 +15,34 @@
 		"1.3.2" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST."
 		],
-		"1.3.1" : [ "Update to vcmi-1.7 format" ],
-		"1.3.0" : [ "Changed line-up", "Native Terrain is now Meadow" ],
-		"1.2.4" : [ "Conversion to vcmi-1.4.0 format" ],
-		"1.2.3" : [ "Conversion to vcmi-1.3.2 format" ],
-		"1.2.2" : [ "Conversion to vcmi-1.2 format" ],
-		"1.2.1" : [ "New fixes" ],
-		"1.2.0" : [ "Fixes" ],
-		"1.1.0" : [ "Puzzle map" ],
-		"1.0.0" : [ "Initial release" ]
+		"1.3.1" : [
+			"Update to vcmi-1.7 format"
+		],
+		"1.3.0" : [
+			"Changed line-up",
+			"Native Terrain is now Meadow"
+		],
+		"1.2.4" : [
+			"Conversion to vcmi-1.4.0 format"
+		],
+		"1.2.3" : [
+			"Conversion to vcmi-1.3.2 format"
+		],
+		"1.2.2" : [
+			"Conversion to vcmi-1.2 format"
+		],
+		"1.2.1" : [
+			"New fixes"
+		],
+		"1.2.0" : [
+			"Fixes"
+		],
+		"1.1.0" : [
+			"Puzzle map"
+		],
+		"1.0.0" : [
+			"Initial release"
+		]
 	},
 	"factions" : [
 		"config/mythology/town/buildings.json",
@@ -32,29 +51,27 @@
 		"config/mythology/town/spells.json",
 		"config/mythology/town/structures.json",
 		"config/mythology/town/puzzle.json"
-
 	],
 	"creatures" : [
 		"config/mythology/creatures/lv1.json",
 		"config/mythology/creatures/lv1up.json",
-        "config/mythology/creatures/lv2.json",
-        "config/mythology/creatures/lv2up.json",
+		"config/mythology/creatures/lv2.json",
+		"config/mythology/creatures/lv2up.json",
 		"config/mythology/creatures/lv3.json",
 		"config/mythology/creatures/lv3up.json",
 		"config/mythology/creatures/lv4.json",
-        "config/mythology/creatures/lv4up.json",
-        "config/mythology/creatures/lv5.json",
+		"config/mythology/creatures/lv4up.json",
+		"config/mythology/creatures/lv5.json",
 		"config/mythology/creatures/lv5up.json",
 		"config/mythology/creatures/lv6.json",
 		"config/mythology/creatures/lv6up.json",
 		"config/mythology/creatures/lv7.json",
 		"config/mythology/creatures/lv7up.json",
-        "config/mythology/creatures/Medusa.json"
+		"config/mythology/creatures/Medusa.json"
 	],
 	"heroClasses" : [
 		"config/mythology/classes/Strategist.json",
 		"config/mythology/classes/Oracle.json"
-
 	],
 
 	"heroes" : [
@@ -68,14 +85,15 @@
 		"config/mythology/heroes/electara.json",
 		"config/mythology/heroes/iason.json",
 		"config/mythology/heroes/knossos.json",
-	    "config/mythology/heroes/menelaos.json",
+		"config/mythology/heroes/menelaos.json",
 		"config/mythology/heroes/penelope.json",
 		"config/mythology/heroes/perseys.json",
 		"config/mythology/heroes/pholos.json",
 		"config/mythology/heroes/pythia.json",
 		"config/mythology/heroes/sibyl.json",
 		"config/mythology/heroes/tyreos.json"
-		
 	],
-	"objects" : [ "config/mythology/dwellings" ]
+	"objects" : [
+		"config/mythology/dwellings"
+	]
 }

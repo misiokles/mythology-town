@@ -3,7 +3,6 @@
 		"class" : "myStrategist",
 		"female" : true,
 
-		
 		"texts" : {
 			"name" : "Perseys",
 			"biography" : "wip.",
@@ -19,7 +18,6 @@
 			"large" : "mythology/heroes/perseys/portrait-large.png",
 			"small" : "mythology/heroes/perseys/portrait-small.png"
 		},
-
 
 		"army" : [
 			{
@@ -39,11 +37,17 @@
 			}
 		],
 		"skills" : [
-			{ "skill" : "scouting", "level" : "basic" },
-			{ "skill" : "pathfinding", "level" : "basic" }
+			{
+				"skill" : "scouting",
+				"level" : "basic"
+			},
+			{
+				"skill" : "pathfinding",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"creature" : "mylv3"
-		}		
+		}
 	}
 }

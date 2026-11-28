@@ -35,8 +35,14 @@
 			}
 		],
 		"skills" : [
-			{ "skill" : "armorer", "level" : "basic" },
-			{ "skill" : "logistics", "level" : "basic" }
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			},
+			{
+				"skill" : "logistics",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"secondary" : "logistics"

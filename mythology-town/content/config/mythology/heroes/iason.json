@@ -10,7 +10,7 @@
 				"description" : "{Gold}\r\n\r\nIncreases kingdom's income by 350 gold per day.",
 				"name" : "+350 Gold"
 			}
-		}, 
+		},
 		"images" : {
 			"specialtySmall" : "mythology/heroes/iason/spec-small.png",
 			"specialtyLarge" : "mythology/heroes/iason/spec-large.png",
@@ -34,9 +34,15 @@
 				"min" : 6
 			}
 		],
-        "skills" : [
-			{ "skill" : "luck", "level" : "basic" },
-			{ "skill" : "offence", "level" : "basic" }
+		"skills" : [
+			{
+				"skill" : "luck",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
@@ -44,7 +50,7 @@
 					"type" : "GENERATE_RESOURCE",
 					"subtype" : "gold",
 					"val" : 350
-                }
+				}
 			}
 		}
 	}

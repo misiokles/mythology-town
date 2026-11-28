@@ -10,7 +10,7 @@
 				"tooltip" : "Creature Bonus: Colosuss",
 				"name" : "Colosuss"
 			}
-		}, 
+		},
 		"images" : {
 			"specialtySmall" : "mythology/heroes/atlas/spec-small.png",
 			"specialtyLarge" : "mythology/heroes/atlas/spec-large.png",
@@ -46,6 +46,6 @@
 		],
 		"specialty" : {
 			"creature" : "mylv7"
-		}		
+		}
 	}
 }

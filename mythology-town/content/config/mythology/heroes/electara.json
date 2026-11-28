@@ -2,7 +2,7 @@
 	"electara" : {
 		"class" : "myOracle",
 		"female" : false,
-         "texts" : {
+		"texts" : {
 			"name" : "Electara",
 			"biography" : "undetermined.",
 			"specialty" : {
@@ -12,13 +12,14 @@
 			}
 		},
 		"images" : {
-			
 			"specialtySmall" : "mythology/heroes/electara/spec-small.png",
 			"specialtyLarge" : "mythology/heroes/electara/spec-large.png",
 			"large" : "mythology/heroes/electara/portrait-large.png",
 			"small" : "mythology/heroes/electara/portrait-small.png"
 		},
-        "spellbook" : [ "magicArrow" ],
+		"spellbook" : [
+			"magicArrow"
+		],
 		"army" : [
 			{
 				"creature" : "mylv1",
@@ -36,9 +37,15 @@
 				"min" : 3
 			}
 		],
-       "skills" : [
-			{ "skill" : "wisdom", "level" : "basic" },
-			{ "skill" : "earthMagic", "level" : "basic" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "earthMagic",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
@@ -51,4 +58,3 @@
 		}
 	}
 }
-

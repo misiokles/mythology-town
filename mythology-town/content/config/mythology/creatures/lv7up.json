@@ -17,19 +17,19 @@
 		"attack" : 24,
 		"defense" : 25,
 		"damage" : {
-			 "min" : 45,
-			 "max" : 55
+			"min" : 45,
+			"max" : 55
 		},
 		"fightValue" : 15000,
 		"aiValue" : 22500,
 		"advMapAmount" : {
-			 "min" : 2,
-			 "max" : 5
+			"min" : 2,
+			"max" : 5
 		},
 		"growth" : 1,
 		"hasDoubleWeek" : false,
-		"abilities" : //no melee penalty?
-		{
+		//no melee penalty?
+		"abilities" : {
 			"king3" : {
 				"type" : "KING",
 				"val" : 3,
@@ -48,7 +48,7 @@
 				"type" : "SPECIFIC_SPELL_POWER",
 				"subtype" : "spell.thunderbolt",
 				"val" : 10
-		    },
+			},
 			"hateRedDragons" : {
 				"type" : "HATE",
 				"subtype" : "creature.redDragon",
@@ -62,7 +62,7 @@
 				"subtype" : "creature.blackDragon",
 				"val" : 50
 			}
-		},		
+		},
 		"graphics" : {
 			"animation" : "mythology/battle/lv7.DEF",
 			"map" : "mythology/map/lv7.def",
@@ -85,7 +85,20 @@
 					"lowerX" : 19,
 					"lowerY" : -1
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
 		},
 		"sound" : {
