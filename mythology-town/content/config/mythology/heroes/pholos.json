@@ -6,7 +6,7 @@
 			"name" : "Pholos",
 			"biography" : "undetermined.",
 			"specialty" : {
-				"description" : "Hero can cast the Disrupting Ray spell with increased effectiveness",
+				"description" : "Disrupting Ray reduces the target's Defense by 2 additional points.",
 				"tooltip" : "Spell Bonus: Disrupting Ray",
 				"name" : "Disrupting Ray"
 			}
@@ -48,13 +48,8 @@
 			}
 		],
 		"specialty" : {
-			"bonuses" : {
-				"disruptingRay" : {
-					"addInfo" : -2,
-					"subtype" : "disruptingRay",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
-				}
-			}
+			"spellFixedAdditive" : "disruptingRay",
+			"spellFixedValues" : [ -2 ]
 		}
 	}
 }
