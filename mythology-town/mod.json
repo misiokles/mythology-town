@@ -12,7 +12,10 @@
 		"newtown-terrains.meadlandterrain"
 	],
 	"changelog" : {
-		"1.3.3" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Updated fixed spell specialty configuration."],
+		"1.3.3" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Updated fixed spell specialty configuration."
+		],
 		"1.3.2" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST."
 		],
